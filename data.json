@@ -1,0 +1,118 @@
+{
+  "users": [
+    {
+      "id": "janarathina21@gmail.com",
+      "username": "Jana",
+      "email": "janarathina21@gmail.com",
+      "passwordHash": "b8a97f434c43ce3ee9470b4700a06ed5:3d516adbc2c67c15a302dc59c8eeb92702069c6bfb73301d4d175723dfaf0471dc13488f3a54058e75e1ff9588ce8c3db5b9136e3793e0062505bfc3b66efda4",
+      "updatedAt": "2026-12-14 10:38:35"
+    },
+    {
+      "id": "janarathinababu41@gmail.com",
+      "username": "Jana",
+      "email": "janarathinababu41@gmail.com",
+      "passwordHash": "40e482d89ae27fe82ddb58144753870a:7cbbedfa14bc6a2384a401cc0151058c9d50ea9756bf94abd1b9977fbd07971f271a6e113ffc7d5a3730e2514791ac024acf35c9330d67fcdd810e279f160e13",
+      "updatedAt": "2026-12-10 11:37:05",
+      "createdAt": "2026-12-10 11:37:05"
+    }
+  ],
+  "employees": [
+    {
+      "id": "1",
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "name": "Vijay",
+      "email": "janarathina21@gmail.com",
+      "totalAdvance": 20000,
+      "totalDeducted": 0,
+      "balance": 20000,
+      "status": "Not Updated",
+      "lastUpdated": "2026-12-11 10:39:28"
+    },
+    {
+      "id": "2",
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "name": "1",
+      "email": "",
+      "totalAdvance": 0,
+      "totalDeducted": 0,
+      "balance": 0,
+      "status": "Cleared",
+      "lastUpdated": "2026-12-10 10:18:47"
+    },
+    {
+      "id": "3",
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "name": "1",
+      "email": "",
+      "totalAdvance": 0,
+      "totalDeducted": 0,
+      "balance": 0,
+      "status": "Cleared",
+      "lastUpdated": "2026-12-10 10:18:47"
+    },
+    {
+      "id": "4",
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "name": "1",
+      "email": "",
+      "totalAdvance": 0,
+      "totalDeducted": 0,
+      "balance": 0,
+      "status": "Cleared",
+      "lastUpdated": "2026-12-10 10:18:47"
+    },
+    {
+      "id": "5",
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "name": "2",
+      "email": "",
+      "totalAdvance": 0,
+      "totalDeducted": 0,
+      "balance": 0,
+      "status": "Cleared",
+      "lastUpdated": "2026-12-10 10:18:47"
+    },
+    {
+      "id": "6",
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "name": "2",
+      "email": "",
+      "totalAdvance": 0,
+      "totalDeducted": 0,
+      "balance": 0,
+      "status": "Cleared",
+      "lastUpdated": "2026-12-10 10:18:47"
+    },
+    {
+      "id": "7",
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "name": "3",
+      "email": "",
+      "totalAdvance": 0,
+      "totalDeducted": 0,
+      "balance": 0,
+      "status": "Cleared",
+      "lastUpdated": "2026-12-10 10:18:47"
+    }
+  ],
+  "transactions": [
+    {
+      "transactionId": 3,
+      "ownerEmail": "janarathina21@gmail.com",
+      "userId": "janarathina21@gmail.com",
+      "employeeId": "1",
+      "employeeName": "Vijay",
+      "type": "ADVANCE",
+      "amount": 20000,
+      "createdAt": "2026-12-11 10:21:55"
+    }
+  ],
+  "nextTxnId": 4
+}
